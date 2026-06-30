@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap');
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+  font-family: 'Open Sans', sans-serif; 
+}
+
+body { 
+  background-color: #111217; /* Preto fundo Grafana */
+  color: #e0e0e0; 
+}
+
+.login-page { 
+  display: flex; 
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh; 
+}
+
+.brand-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.brand-text {
+  font-size: 32px;
+  font-weight: 600;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.login-box { 
+  background: #181b1f; /* Preto um pouco mais claro */
+  padding: 40px; 
+  border-radius: 8px; 
+  border: 1px solid #2c3235; 
+  width: 420px; 
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5); 
+  animation: fadeIn 0.4s ease-out; 
+}
+
+@keyframes fadeIn { 
+  from { opacity: 0; transform: translateY(10px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+
+.title { 
+  color: white; 
+  font-size: 22px; 
+  font-weight: 400; 
+  text-align: center;
+  margin-bottom: 32px; 
+}
+
+.input-group { 
+  display: flex; 
+  flex-direction: column; 
+  margin-bottom: 24px; 
+}
+
+.input-group label { 
+  margin-bottom: 8px; 
+  font-size: 14px; 
+  font-weight: 600;
+  color: #c7d0d9; 
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper input { 
+  width: 100%;
+  background-color: #22252b; /* Preto mais claro para as caixas */
+  color: white; 
+  border: 1px solid #373a40; 
+  border-radius: 6px; 
+  padding: 12px 40px 12px 14px; 
+  font-size: 15px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2); 
+  transition: border-color 0.2s; 
+}
+
+/* Matador do Fundo Amarelo de Autofill do Chrome */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active{
+    -webkit-box-shadow: 0 0 0 30px #22252b inset !important;
+    -webkit-text-fill-color: white !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.input-wrapper input:focus { 
+  outline: none; 
+  border-color: #F26622; /* Foco no Laranja Grafana */
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #8c8fa3;
+  cursor: pointer;
+  display: flex;
+  padding: 4px;
+  transition: color 0.2s;
+}
+
+.toggle-password:hover {
+  color: #ffffff;
+}
+
+/* Botão Laranja Grafana */
+.btn-login { 
+  margin-top: 8px; 
+  padding: 12px; 
+  width: 100%;
+  background-color: #F26622; 
+  color: white; 
+  border: none; 
+  border-radius: 6px; 
+  font-size: 15px;
+  font-weight: 600; 
+  cursor: pointer; 
+  transition: background-color 0.2s, transform 0.1s; 
+}
+
+.btn-login:hover { background-color: #d9571c; }
+.btn-login:active { transform: scale(0.98); }
+
+/* Link Esqueci a Senha Laranja */
+.forgot-link {
+  display: block;
+  text-align: center;
+  margin-top: 24px;
+  color: #F26622;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.forgot-link:hover { color: #d9571c; text-decoration: underline; }
