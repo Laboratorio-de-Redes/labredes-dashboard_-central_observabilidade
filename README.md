@@ -1,5 +1,9 @@
 # 🌐 Plataforma de Observabilidade e Gerenciamento de Redes (VM2)
 
+*_Autor: Pedro Henrique Miura_* [![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=flat&logo=github&logoColor=white)](https://github.com/phgmiura)
+
+---
+
 Bem-vindo ao repositório do **Dashboard Central de Observabilidade**, desenvolvido como parte do projeto de Laboratório de Redes do curso de Engenharia Elétrica do **Instituto Federal do Espírito Santo (IFES) - Campus Guarapari**.
 
 Este projeto implementa a **VM2**, responsável por prover uma interface gráfica unificada e segura para a leitura de métricas de rede, telemetria, topologia e logs de segurança, consumindo dados do Motor Analítico Central (VM1).
